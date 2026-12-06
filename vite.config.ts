@@ -5,5 +5,5 @@ import tailwindcss from "@tailwindcss/vite";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: "/typescript_mentory_middle_frontend",
+  base: "/mentory_frontend_typescript/",
 });
