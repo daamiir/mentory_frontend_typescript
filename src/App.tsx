@@ -4,6 +4,7 @@ import { Task1 } from "./tasks/task1/Task1";
 import { Task2 } from "./tasks/task2/Task2";
 import { Task3 } from "./tasks/task3/Task3";
 import { Task4 } from "./tasks/task4/task4";
+import { Task5 } from "./tasks/task5/Task5";
 
 interface TaskRoute {
   path: string;
@@ -16,6 +17,7 @@ const TASKS: TaskRoute[] = [
   { path: "/task2", label: "Task 2", element: <Task2 /> },
   { path: "/task3", label: "Task 3", element: <Task3 /> },
   { path: "/task4", label: "Task 4", element: <Task4 /> },
+  { path: "/task5", label: "Task 5", element: <Task5 /> },
 ];
 
 const App: React.FC = () => {
