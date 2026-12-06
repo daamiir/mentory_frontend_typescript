@@ -1,6 +1,7 @@
 import React from "react";
 import { HashRouter, Routes, Route, NavLink, Navigate } from "react-router-dom";
 import { Task1 } from "./tasks/task1/Task1";
+import { Task2 } from "./tasks/task2/Task2";
 
 interface TaskRoute {
   path: string;
@@ -10,7 +11,7 @@ interface TaskRoute {
 
 const TASKS: TaskRoute[] = [
   { path: "/task1", label: "Task 1", element: <Task1 /> },
-  { path: "/task2", label: "Task 2", element: <Task1 /> },
+  { path: "/task2", label: "Task 2", element: <Task2 /> },
 ];
 
 const App: React.FC = () => {
